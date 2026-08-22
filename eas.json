@@ -1,0 +1,18 @@
+{
+  "cli": {
+    "version": ">= 16.0.0",
+    "appVersionSource": "remote"
+  },
+  "build": {
+    "preview": {
+      "distribution": "internal",
+      "android": {
+        "buildType": "apk"
+      },
+      "env": {
+        "EXPO_PUBLIC_SUPABASE_URL": "https://sexzrbkiaovqewqffkll.supabase.co",
+        "EXPO_PUBLIC_SUPABASE_ANON_KEY": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InNleHpyYmtpYW92cWV3cWZma2xsIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODc0MTE3NzAsImV4cCI6MjEwMjk4Nzc3MH0.IJ_bQrTegc7XQ2258dR2yW7yBdg3H_P3DY4lUABSmmk"
+      }
+    }
+  }
+}

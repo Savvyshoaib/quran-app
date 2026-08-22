@@ -1,0 +1,27 @@
+# Linked to https://sexzrbkiaovqewqffkll.supabase.co
+project_id = "sexzrbkiaovqewqffkll"
+
+[auth]
+site_url = "quranapp://auth/callback"
+additional_redirect_urls = ["quranapp://auth/callback", "quranapp://**"]
+enable_signup = true
+
+[auth.email]
+enable_signup = true
+enable_confirmations = true
+double_confirm_changes = true
+max_frequency = "1m0s"
+otp_length = 8
+otp_expiry = 3600
+
+[api]
+enabled = true
+
+[db]
+major_version = 15
+
+[functions.quran-proxy]
+verify_jwt = true
+
+[functions.ai-assistant]
+verify_jwt = true
